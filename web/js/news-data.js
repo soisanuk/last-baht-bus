@@ -3,39 +3,9 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "Pattaya fireworks fest earns B1.84bn, eyes drone show",
-    "s": "Bangkok Post",
-    "d": "29 Nov 2026"
-  },
-  {
-    "t": "Road closures and diversions announced for Pattaya’s 2026 fireworks",
-    "s": "Nation Thailand",
-    "d": "27 Nov 2026"
-  },
-  {
-    "t": "Police arrest 6 Chinese in Pattaya over 200 million baht monthly crypto exchange",
-    "s": "Thaiger",
-    "d": "28 Nov 2026"
-  },
-  {
-    "t": "Pattaya fireworks festival generates 1.84 billion baht, drone show considered for 2027",
-    "s": "Khaosod English",
-    "d": "29 Nov 2026"
-  },
-  {
-    "t": "Crowds fill Pattaya Beach as fireworks festival ends, 1 billion baht expected",
-    "s": "Thaiger",
-    "d": "29 Nov 2026"
-  },
-  {
-    "t": "Russian man survives 15th-floor fall into Pattaya condo pool",
-    "s": "Thaiger",
-    "d": "27 Nov 2026"
-  },
-  {
-    "t": "Chon Buri police gear up for Tomorrowland Thailand as 150,000 fans expected",
-    "s": "Thaiger",
-    "d": "27 Nov 2026"
+    "t": "News | Changing tides: Pattaya hotels navigate Thailand's shifting tourism trends",
+    "s": "CoStar",
+    "d": "30 Nov 2026"
   },
   {
     "t": "Gen Z Marines opt for early nights and doomscrolling during shore leave at infamous Thai sex resort",
@@ -43,24 +13,34 @@ var NEWS_FEED = [
     "d": "26 Nov 2026"
   },
   {
-    "t": "Israel plans NIS 150,000 campaign to curb tourist misconduct in Thailand amid mounting complaints",
-    "s": "The Jerusalem Post",
-    "d": "29 Nov 2026"
+    "t": "Five-metre python weighing over 30kg captured in Pattaya pond after firefighters use excavator-made waves",
+    "s": "The Times of India",
+    "d": "01 Dec 2026"
   },
   {
-    "t": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
-    "s": "Reuters",
+    "t": "Choosing IGCSE, IB Diploma and A Level Subjects | Regents Pattaya",
+    "s": "Nord Anglia Education",
+    "d": "30 Nov 2026"
+  },
+  {
+    "t": "Para table tennis legends serve up double the excitement at World Championships",
+    "s": "Paralympic.org.",
+    "d": "23 Nov 2026"
+  },
+  {
+    "t": "Thailand Raids Suspected Crypto Exchange Operation in Pattaya With About 200 Million Baht in Monthly Transactions",
+    "s": "TradingView",
     "d": "28 Nov 2026"
   },
   {
-    "t": "Firefighters in Thailand use excavator-made waves to flush 16-foot python from pond",
-    "s": "Yahoo",
-    "d": "29 Nov 2026"
+    "t": "US carrier visit to Thailand's Pattaya lifts hope and sex-tourism risk",
+    "s": "Reuters",
+    "d": "02 Sep 2026"
   },
   {
-    "t": "TAT seeks replacement flights as Norse collapse hits 159,536 seats to Thailand",
-    "s": "Nation Thailand",
-    "d": "30 Nov 2026"
+    "t": "Pattaya, once Thailand’s ‘Sin City,’ beckons weary sailors from the USS Abraham Lincoln",
+    "s": "AP News",
+    "d": "02 Sep 2026"
   },
   {
     "t": "Heir to Billionaire Clan Behind Thailand’s Central Group Dies at 37",
@@ -68,20 +48,40 @@ var NEWS_FEED = [
     "d": "30 Nov 2026"
   },
   {
-    "t": "Parents of woman killed in Thailand visit murder site | NHK WORLD-JAPAN News",
-    "s": "NHKニュース",
+    "t": "Sigenergy Hosts Thailand Powering Future Summit 2026, Highlighting Rooftop Solar and Storage",
+    "s": "Yahoo Finance",
+    "d": "01 Dec 2026"
+  },
+  {
+    "t": "Farmers shun Thailand's Kok River over toxic pollution",
+    "s": "Reuters",
+    "d": "01 Dec 2026"
+  },
+  {
+    "t": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
+    "s": "Bloomberg.com",
     "d": "28 Nov 2026"
+  },
+  {
+    "t": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
+    "s": "Reuters",
+    "d": "28 Nov 2026"
+  },
+  {
+    "t": "The face of a woman who lived in what is now Thailand 13,600 years ago",
+    "s": "Khaosod English",
+    "d": "30 Nov 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
-var FX_RATES = {"date":"2026-11-27","USD":33.93,"AUD":22.63,"GBP":44.52,"EUR":37.18};
+var FX_RATES = {"date":"2026-12-01","USD":33.84,"AUD":22.5,"GBP":44.17,"EUR":36.9};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-11-30","temp":31,"humid":59,"code":3,"hi":31,"rain":29};
+var WX_NOW = {"date":"2026-12-01","temp":27,"humid":77,"code":1,"hi":32,"rain":65};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
-var LOTTO = {"date":"2026-11-16","first":"645654","last2":"06","front3":["101","938"],"back3":["106","782"]};
+var LOTTO = {"date":"2026-12-01","first":"272375","last2":"83","front3":["276","866"],"back3":["417","792"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3680,"date":"2026-11-30","baht":59050};
+var GOLD = {"usd":3601,"date":"2026-12-01","baht":57650};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":59440,"thb":2009828};
+var BTC = {"usd":61030,"thb":2071528};
