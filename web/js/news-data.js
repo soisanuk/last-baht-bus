@@ -3,44 +3,54 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "AQUANOX: Columbia Pictures Aquaverse Unveils Production Design for Thailand’s Biggest Immersive Pool Party in Pattaya on 10 December 2026 - ",
-    "s": "Nation Thailand",
-    "d": "02 Dec 2026"
-  },
-  {
-    "t": "Pattaya skydive team to fly bigger Thai flag after Guinness record",
-    "s": "Thaiger",
-    "d": "02 Dec 2026"
-  },
-  {
-    "t": "Pattaya woman claims dead foreign husband’s signature forged in condo sale",
-    "s": "Thaiger",
-    "d": "02 Dec 2026"
-  },
-  {
-    "t": "Tourist police arrest two foreign men over Pattaya banknote thefts",
-    "s": "Thaiger",
-    "d": "01 Dec 2026"
-  },
-  {
-    "t": "Foreign festivalgoers report Tomorrowland ticket scams by Thai sellers",
-    "s": "Thaiger",
-    "d": "01 Dec 2026"
-  },
-  {
-    "t": "Pattaya condo guard rescues abandoned puppy, adopters sought",
-    "s": "Thaiger",
-    "d": "30 Nov 2026"
-  },
-  {
-    "t": "Pattaya fireworks fest earns B1.84bn, eyes drone show",
-    "s": "Bangkok Post",
-    "d": "29 Nov 2026"
-  },
-  {
     "t": "News | Changing tides: Pattaya hotels navigate Thailand's shifting tourism trends",
     "s": "CoStar",
     "d": "30 Nov 2026"
+  },
+  {
+    "t": "Pattaya, Reimagined: PATTAYA LAND and the Rise of the Luxury Private Pool Villa",
+    "s": "Drift Travel Magazine",
+    "d": "30 Nov 2026"
+  },
+  {
+    "t": "Para table tennis legends serve up double the excitement at World Championships",
+    "s": "Paralympic.org.",
+    "d": "23 Nov 2026"
+  },
+  {
+    "t": "Five-metre python weighing over 30kg captured in Pattaya pond after firefighters use excavator-made waves",
+    "s": "The Times of India",
+    "d": "01 Dec 2026"
+  },
+  {
+    "t": "Pattaya Dolphins United vs Uttaradit FC - live score, predicted lineups and H2H stats",
+    "s": "FotMob",
+    "d": "03 Dec 2026"
+  },
+  {
+    "t": "BTS concerts and Tomorrowland lift hotel bookings in Thailand",
+    "s": "Nation Thailand",
+    "d": "04 Dec 2026"
+  },
+  {
+    "t": "Finnish fireworks team to perform at Pattaya festival",
+    "s": "Scandasia",
+    "d": "27 Nov 2026"
+  },
+  {
+    "t": "Thailand Raids Suspected Crypto Exchange Operation in Pattaya With About 200 Million Baht in Monthly Transactions",
+    "s": "TradingView",
+    "d": "28 Nov 2026"
+  },
+  {
+    "t": "Opinion | Antisemitism Moves to Thailand",
+    "s": "WSJ",
+    "d": "03 Dec 2026"
+  },
+  {
+    "t": "Missing Fitness Influencer Jacques Eilertsen, 37, Found Dead in Thailand: Reports",
+    "s": "People.com",
+    "d": "04 Dec 2026"
   },
   {
     "t": "India has the sari and Japan the kimono. Now Thailand’s Chud Thai is in the spotlight",
@@ -48,40 +58,30 @@ var NEWS_FEED = [
     "d": "02 Dec 2026"
   },
   {
-    "t": "Thailand: Appeals court upholds former PM Thaksin Shinawatra's acquittal in royal insult case",
-    "s": "DW.com",
-    "d": "02 Dec 2026"
+    "t": "Chained monkeys used to harvest coconuts in Thailand",
+    "s": "The Telegraph",
+    "d": "04 Dec 2026"
   },
   {
-    "t": "The Lanna Kingdom: Bikepacking Northern Thailand (Video)",
-    "s": "BIKEPACKING.com",
-    "d": "01 Dec 2026"
+    "t": "Fitness Influencer, 37, Found Dead Naked In Thailand Forest After Vanishing In Middle Of The Night",
+    "s": "NDTV",
+    "d": "05 Dec 2026"
   },
   {
-    "t": "Farmers shun Thailand's Kok River over toxic pollution",
-    "s": "Reuters",
-    "d": "01 Dec 2026"
-  },
-  {
-    "t": "Thailand’s Planned 23% Power Price Hike Sparks Business Backlash",
-    "s": "Bloomberg.com",
-    "d": "02 Dec 2026"
-  },
-  {
-    "t": "A royal look for the perfect shot at Thailand’s Buddhist temples",
-    "s": "AP News",
-    "d": "02 Dec 2026"
+    "t": "Gunman arrested after shopping mall shooting kills pregnant woman in Thailand",
+    "s": "The Independent",
+    "d": "04 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
-var FX_RATES = {"date":"2026-12-02","USD":34.06,"AUD":22.56,"GBP":44.34,"EUR":36.97};
+var FX_RATES = {"date":"2026-12-04","USD":34.06,"AUD":22.37,"GBP":44.1,"EUR":36.78};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-03","temp":26,"humid":81,"code":0,"hi":33,"rain":18};
+var WX_NOW = {"date":"2026-12-05","temp":31,"humid":65,"code":2,"hi":32,"rain":40};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-01","first":"272375","last2":"83","front3":["276","866"],"back3":["417","792"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3661,"date":"2026-12-02","baht":58950};
+var GOLD = {"usd":3795,"date":"2026-12-05","baht":61150};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":59135,"thb":2012139};
+var BTC = {"usd":44880,"thb":1524925};
