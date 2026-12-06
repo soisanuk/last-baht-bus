@@ -3,29 +3,19 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "News | Changing tides: Pattaya hotels navigate Thailand's shifting tourism trends",
-    "s": "CoStar",
-    "d": "30 Nov 2026"
-  },
-  {
-    "t": "Pattaya, Reimagined: PATTAYA LAND and the Rise of the Luxury Private Pool Villa",
-    "s": "Drift Travel Magazine",
-    "d": "30 Nov 2026"
-  },
-  {
     "t": "Para table tennis legends serve up double the excitement at World Championships",
     "s": "Paralympic.org.",
     "d": "23 Nov 2026"
   },
   {
-    "t": "Five-metre python weighing over 30kg captured in Pattaya pond after firefighters use excavator-made waves",
-    "s": "The Times of India",
-    "d": "01 Dec 2026"
+    "t": "PT Satun FC vs Pattaya Dolphins United - live score, predicted lineups and H2H stats",
+    "s": "FotMob",
+    "d": "05 Dec 2026"
   },
   {
-    "t": "Pattaya Dolphins United vs Uttaradit FC - live score, predicted lineups and H2H stats",
-    "s": "FotMob",
-    "d": "03 Dec 2026"
+    "t": "Pattaya, Reimagined: PATTAYA LAND and the Rise of the Luxury Private Pool Villa",
+    "s": "Drift Travel Magazine",
+    "d": "30 Nov 2026"
   },
   {
     "t": "BTS concerts and Tomorrowland lift hotel bookings in Thailand",
@@ -43,6 +33,16 @@ var NEWS_FEED = [
     "d": "28 Nov 2026"
   },
   {
+    "t": "US carrier visit to Thailand's Pattaya lifts hope and sex-tourism risk",
+    "s": "Reuters",
+    "d": "02 Sep 2026"
+  },
+  {
+    "t": "USS Abraham Lincoln: US sailors arrive in Thailand's Pattaya after record 250 days at sea",
+    "s": "BBC",
+    "d": "02 Sep 2026"
+  },
+  {
     "t": "Opinion | Antisemitism Moves to Thailand",
     "s": "WSJ",
     "d": "03 Dec 2026"
@@ -53,9 +53,9 @@ var NEWS_FEED = [
     "d": "04 Dec 2026"
   },
   {
-    "t": "India has the sari and Japan the kimono. Now Thailand’s Chud Thai is in the spotlight",
-    "s": "CNN",
-    "d": "02 Dec 2026"
+    "t": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
+    "s": "Motorsport.com",
+    "d": "05 Dec 2026"
   },
   {
     "t": "Chained monkeys used to harvest coconuts in Thailand",
@@ -63,25 +63,25 @@ var NEWS_FEED = [
     "d": "04 Dec 2026"
   },
   {
+    "t": "Bomb attack sets 7-Eleven ablaze in southern Thailand",
+    "s": "The Standard (HK)",
+    "d": "06 Dec 2026"
+  },
+  {
     "t": "Fitness Influencer, 37, Found Dead Naked In Thailand Forest After Vanishing In Middle Of The Night",
     "s": "NDTV",
     "d": "05 Dec 2026"
-  },
-  {
-    "t": "Gunman arrested after shopping mall shooting kills pregnant woman in Thailand",
-    "s": "The Independent",
-    "d": "04 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
 var FX_RATES = {"date":"2026-12-04","USD":34.06,"AUD":22.37,"GBP":44.1,"EUR":36.78};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-05","temp":31,"humid":65,"code":2,"hi":32,"rain":40};
+var WX_NOW = {"date":"2026-12-06","temp":31,"humid":67,"code":1,"hi":31,"rain":53};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-01","first":"272375","last2":"83","front3":["276","866"],"back3":["417","792"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3795,"date":"2026-12-05","baht":61150};
+var GOLD = {"usd":3795,"date":"2026-12-06","baht":61150};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":44880,"thb":1524925};
+var BTC = {"usd":43852,"thb":1490014};
