@@ -3,85 +3,85 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "Para table tennis legends serve up double the excitement at World Championships",
-    "s": "Paralympic.org.",
-    "d": "23 Nov 2026"
+    "t": "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
+    "s": "Newsday",
+    "d": "08 Dec 2026"
   },
   {
-    "t": "PT Satun FC vs Pattaya Dolphins United - live score, predicted lineups and H2H stats",
-    "s": "FotMob",
-    "d": "05 Dec 2026"
+    "t": "Two Russians attacked after alleged spitting at Pattaya noodle shop",
+    "s": "Khaosod English",
+    "d": "07 Dec 2026"
   },
   {
-    "t": "Pattaya, Reimagined: PATTAYA LAND and the Rise of the Luxury Private Pool Villa",
-    "s": "Drift Travel Magazine",
-    "d": "30 Nov 2026"
+    "t": "Pattaya driver charged over stray dogs dumped beside condo site",
+    "s": "Thaiger",
+    "d": "08 Dec 2026"
   },
   {
-    "t": "BTS concerts and Tomorrowland lift hotel bookings in Thailand",
-    "s": "Nation Thailand",
-    "d": "04 Dec 2026"
+    "t": "Russians knifed during brawl with motorcyclists",
+    "s": "Bangkok Post",
+    "d": "07 Dec 2026"
   },
   {
-    "t": "Finnish fireworks team to perform at Pattaya festival",
-    "s": "Scandasia",
-    "d": "27 Nov 2026"
+    "t": "Used condoms found near Pattaya beach prompt calls for nighttime patrols",
+    "s": "Khaosod English",
+    "d": "08 Dec 2026"
   },
   {
-    "t": "Thailand Raids Suspected Crypto Exchange Operation in Pattaya With About 200 Million Baht in Monthly Transactions",
-    "s": "TradingView",
-    "d": "28 Nov 2026"
+    "t": "Russian man found dead after rooftop bar visit in Pattaya",
+    "s": "Thaiger",
+    "d": "08 Dec 2026"
   },
   {
-    "t": "US carrier visit to Thailand's Pattaya lifts hope and sex-tourism risk",
-    "s": "Reuters",
-    "d": "02 Sep 2026"
+    "t": "Rival speedboat operators clash in front of visitors heading to Koh Larn",
+    "s": "Thaiger",
+    "d": "08 Dec 2026"
   },
   {
-    "t": "USS Abraham Lincoln: US sailors arrive in Thailand's Pattaya after record 250 days at sea",
-    "s": "BBC",
-    "d": "02 Sep 2026"
+    "t": "Pattaya court examines witnesses in Thai teenager murder case against Australian",
+    "s": "SRN News",
+    "d": "08 Dec 2026"
   },
   {
-    "t": "Opinion | Antisemitism Moves to Thailand",
-    "s": "WSJ",
-    "d": "03 Dec 2026"
-  },
-  {
-    "t": "Missing Fitness Influencer Jacques Eilertsen, 37, Found Dead in Thailand: Reports",
-    "s": "People.com",
-    "d": "04 Dec 2026"
-  },
-  {
-    "t": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
-    "s": "Motorsport.com",
-    "d": "05 Dec 2026"
-  },
-  {
-    "t": "Chained monkeys used to harvest coconuts in Thailand",
-    "s": "The Telegraph",
-    "d": "04 Dec 2026"
-  },
-  {
-    "t": "Bomb attack sets 7-Eleven ablaze in southern Thailand",
-    "s": "The Standard (HK)",
+    "t": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+    "s": "Bloomberg.com",
     "d": "06 Dec 2026"
   },
   {
-    "t": "Fitness Influencer, 37, Found Dead Naked In Thailand Forest After Vanishing In Middle Of The Night",
-    "s": "NDTV",
-    "d": "05 Dec 2026"
+    "t": "Thailand: PM Anutin faces no-confidence motion",
+    "s": "DW.com",
+    "d": "07 Dec 2026"
+  },
+  {
+    "t": "Senior Myanmar rebel commander detained in Thailand",
+    "s": "Thai PBS World",
+    "d": "07 Dec 2026"
+  },
+  {
+    "t": "Viral video of baggage-tossing at Thailand’s Bangkok airport stirs debate",
+    "s": "South China Morning Post",
+    "d": "08 Dec 2026"
+  },
+  {
+    "t": "Australian man goes on trial in Pattaya suitcase murder case",
+    "s": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "d": "07 Dec 2026"
+  },
+  {
+    "t": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+    "s": "Al Jazeera",
+    "d": "07 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
-var FX_RATES = {"date":"2026-12-04","USD":34.06,"AUD":22.37,"GBP":44.1,"EUR":36.78};
+var FX_RATES = {"date":"2026-12-07","USD":33.85,"AUD":22.32,"GBP":43.96,"EUR":36.78};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-06","temp":31,"humid":67,"code":1,"hi":31,"rain":53};
+var WX_NOW = {"date":"2026-12-08","temp":29,"humid":81,"code":51,"hi":31,"rain":100};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-01","first":"272375","last2":"83","front3":["276","866"],"back3":["417","792"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3795,"date":"2026-12-06","baht":61150};
+var GOLD = {"usd":3778,"date":"2026-12-08","baht":60500};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":43852,"thb":1490014};
+var BTC = {"usd":47467,"thb":1606757};
