@@ -3,24 +3,24 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "Australian man accused of murdering Thai teenager found in suitcase claims ‘she tried to kill me’ as trial begins",
-    "s": "The Guardian",
+    "t": "Thai police say teen may have been alive when she was stuffed into suitcase as Australian man’s trial begins",
+    "s": "The Independent",
+    "d": "09 Dec 2026"
+  },
+  {
+    "t": "Thai teenager's father appeals for justice in Pattaya murder case against Australian",
+    "s": "Reuters",
     "d": "08 Dec 2026"
   },
   {
-    "t": "Bizarre scenes as trial of accused suitcase killer opens in Thailand",
-    "s": "The Age",
-    "d": "08 Dec 2026"
+    "t": "Transgender theft suspect touches crotch, wipes hand on tourist’s face",
+    "s": "Thaiger",
+    "d": "10 Dec 2026"
   },
   {
-    "t": "Two Russians attacked after alleged spitting at Pattaya noodle shop",
-    "s": "Khaosod English",
-    "d": "07 Dec 2026"
-  },
-  {
-    "t": "Pattaya upgrades railway road with new LED streetlights",
-    "s": "Pattaya Mail",
-    "d": "08 Dec 2026"
+    "t": "Thailand bets on Tomorrowland to spur tourism, shed Pattaya’s ‘sin city’ image",
+    "s": "South China Morning Post",
+    "d": "10 Dec 2026"
   },
   {
     "t": "Thailand video news | Sushiro Tuna Worms, Chon Buri Murder Case, Pattaya Speedboat Brawl",
@@ -28,23 +28,38 @@ var NEWS_FEED = [
     "d": "09 Dec 2026"
   },
   {
-    "t": "Father of Pattaya suitcase murder victim appeals for justice",
-    "s": "Bangkok Post",
-    "d": "08 Dec 2026"
+    "t": "Swedish tourist, Dutch man clash over boxing machine in Pattaya",
+    "s": "Thaiger",
+    "d": "09 Dec 2026"
   },
   {
-    "t": "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
-    "s": "Dayton Daily News",
-    "d": "08 Dec 2026"
+    "t": "Australian suspect disputes autopsy in Pattaya murder trial",
+    "s": "Thaiger",
+    "d": "10 Dec 2026"
   },
   {
-    "t": "Thai teen may have been alive when put in suitcase, police say as trial begins",
-    "s": "South China Morning Post",
-    "d": "08 Dec 2026"
+    "t": "Pattaya’s festival surge lifts the Eastern Seaboard as Thailand looks to 2027",
+    "s": "Pattaya Mail",
+    "d": "10 Dec 2026"
   },
   {
     "t": "Arakan Army: Thailand caught in diplomatic tug-of-war after detaining Myanamar rebel leader",
     "s": "BBC",
+    "d": "08 Dec 2026"
+  },
+  {
+    "t": "Thailand's eternal youth boom",
+    "s": "DW.com",
+    "d": "09 Dec 2026"
+  },
+  {
+    "t": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase | Australia news",
+    "s": "The Guardian",
+    "d": "09 Dec 2026"
+  },
+  {
+    "t": "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
+    "s": "AP News",
     "d": "08 Dec 2026"
   },
   {
@@ -53,30 +68,15 @@ var NEWS_FEED = [
     "d": "09 Dec 2026"
   },
   {
-    "t": "Australian man faces death penalty in case of girl found dead in suitcase in Thailand",
-    "s": "The Independent",
+    "t": "Thailand facing ‘winter that never comes’",
+    "s": "Bangkok Post",
     "d": "09 Dec 2026"
-  },
-  {
-    "t": "Why Thailand is slamming the door on cheap EV imports as pickup sales stall",
-    "s": "South China Morning Post",
-    "d": "07 Dec 2026"
-  },
-  {
-    "t": "Tomorrowland Thailand 2026 unveils seven stages, Thai artists and global stars",
-    "s": "Nation Thailand",
-    "d": "08 Dec 2026"
-  },
-  {
-    "t": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
-    "s": "Al Jazeera",
-    "d": "07 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
-var FX_RATES = {"date":"2026-12-08","USD":33.86,"AUD":22.27,"GBP":43.99,"EUR":36.73};
+var FX_RATES = {"date":"2026-12-09","USD":33.88,"AUD":22.33,"GBP":44.2,"EUR":36.86};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-09","temp":29,"humid":86,"code":0,"hi":32,"rain":91};
+var WX_NOW = {"date":"2026-12-10","temp":27,"humid":91,"code":2,"hi":31,"rain":98};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
@@ -84,4 +84,4 @@ var LOTTO = {"date":"2026-12-01","first":"272375","last2":"83","front3":["276","
 // XAU, plus Thai baht-weight gold (96.5%)
 var GOLD = {"usd":3778,"date":"2026-12-09","baht":60500};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":48497,"thb":1644880};
+var BTC = {"usd":48330,"thb":1638838};
