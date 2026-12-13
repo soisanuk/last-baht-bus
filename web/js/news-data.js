@@ -3,44 +3,44 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "Korean man detained after woman’s body found in Pattaya condo",
-    "s": "Khaosod English",
-    "d": "11 Dec 2026"
-  },
-  {
-    "t": "Tomorrowland pushes central Pattaya hotel occupancy to 90%",
-    "s": "Thaiger",
-    "d": "12 Dec 2026"
-  },
-  {
-    "t": "Musical bingo brings nostalgia and laughter to Pattaya City Expats Club",
-    "s": "Pattaya Mail",
-    "d": "11 Dec 2026"
-  },
-  {
-    "t": "Thailand bets on Tomorrowland to spur tourism, shed Pattaya’s ‘sin city’ image",
-    "s": "South China Morning Post",
-    "d": "10 Dec 2026"
-  },
-  {
     "t": "Korean held after decaying female body found in Pattaya condo",
     "s": "Bangkok Post",
     "d": "12 Dec 2026"
   },
   {
-    "t": "Pickup crashes into rear of trailer near Laem Chabang Port, one injured",
-    "s": "Pattaya Mail",
-    "d": "11 Dec 2026"
-  },
-  {
-    "t": "German fugitive wanted over child pornography caught in Pattaya",
+    "t": "Motorcycle taxi riders line up for Tomorrowland crowds in Pattaya",
     "s": "Thaiger",
-    "d": "11 Dec 2026"
+    "d": "13 Dec 2026"
   },
   {
-    "t": "Pattaya taxi fare sign goes viral, prices near Tomorrowland draw criticism",
+    "t": "Two men assault Pattaya car showroom manager in attempted phone robbery",
     "s": "Pattaya Mail",
-    "d": "10 Dec 2026"
+    "d": "12 Dec 2026"
+  },
+  {
+    "t": "South Korean man detained over woman's death at luxury Pattaya condo",
+    "s": "Khaosod English",
+    "d": "12 Dec 2026"
+  },
+  {
+    "t": "Car slams into 18-wheel trailer near Pattaya, catches fire and traps driver",
+    "s": "Pattaya Mail",
+    "d": "12 Dec 2026"
+  },
+  {
+    "t": "Woman found dead inside Pattaya condo after South Korean man flees in BMW",
+    "s": "Pattaya Mail",
+    "d": "12 Dec 2026"
+  },
+  {
+    "t": "South Korean man held after decomposing body found in Pattaya condo",
+    "s": "Thaiger",
+    "d": "12 Dec 2026"
+  },
+  {
+    "t": "Pattaya foreign nightlife touts accused of harassing tourists",
+    "s": "Thaiger",
+    "d": "13 Dec 2026"
   },
   {
     "t": "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
@@ -48,40 +48,40 @@ var NEWS_FEED = [
     "d": "11 Dec 2026"
   },
   {
+    "t": "Anwar says Israeli presence in Thailand potential threat to Malaysia",
+    "s": "Bangkok Post",
+    "d": "13 Dec 2026"
+  },
+  {
     "t": "Thailand's prime minister wins parliamentary no-confidence vote",
     "s": "Reuters",
     "d": "11 Dec 2026"
   },
   {
-    "t": "Thailand Faces Weaker Tourism in 2027 as Chinese Arrivals Shrink",
-    "s": "Bloomberg.com",
-    "d": "11 Dec 2026"
+    "t": "Geminid meteor shower visible across Thailand on nights of Dec 13 and 14",
+    "s": "Nation Thailand",
+    "d": "13 Dec 2026"
   },
   {
-    "t": "Wild tiger from Huai Kha Khaeng sanctuary seen in Chiang Mai community forest",
-    "s": "Thai PBS World",
-    "d": "11 Dec 2026"
+    "t": "Rangers in Thailand heard an elephant mother calling all night, and at dawn they found her calf stuck in",
+    "s": "The Times of India",
+    "d": "13 Dec 2026"
   },
   {
-    "t": "Thailand sees luxury property boom",
-    "s": "NHKニュース",
-    "d": "11 Dec 2026"
-  },
-  {
-    "t": "Inside an $8,000,000 Mega Mansion in Koh Samui, Thailand",
-    "s": "Yahoo",
-    "d": "12 Dec 2026"
+    "t": "55 Cambodians caught in illegal border crossing to work in Thailand",
+    "s": "Khaosod English",
+    "d": "13 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
 var FX_RATES = {"date":"2026-12-11","USD":33.96,"AUD":22.19,"GBP":44,"EUR":36.74};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-12","temp":28,"humid":86,"code":0,"hi":33,"rain":84};
+var WX_NOW = {"date":"2026-12-13","temp":28,"humid":89,"code":1,"hi":31,"rain":100};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-01","first":"272375","last2":"83","front3":["276","866"],"back3":["417","792"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3731,"date":"2026-12-12","baht":59950};
+var GOLD = {"usd":3731,"date":"2026-12-13","baht":59950};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":48093,"thb":1636163};
+var BTC = {"usd":47745,"thb":1624650};
