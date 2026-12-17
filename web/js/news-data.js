@@ -18,13 +18,18 @@ var NEWS_FEED = [
     "d": "15 Dec 2026"
   },
   {
-    "t": "Pattaya ride dispute erupts over extra fare for second passenger",
+    "t": "Baht bus driver runs after foreign motorist following Pattaya collision",
     "s": "Pattaya Mail",
-    "d": "15 Dec 2026"
+    "d": "16 Dec 2026"
   },
   {
-    "t": "Foreigner chased in Pattaya after car drags songthaew driver",
+    "t": "Pattaya raid nets two Chinese men, four mystery passports",
     "s": "Thaiger",
+    "d": "17 Dec 2026"
+  },
+  {
+    "t": "Australian man stabbed after online challenge from Thai girlfriend’s ex",
+    "s": "Pattaya Mail",
     "d": "16 Dec 2026"
   },
   {
@@ -33,14 +38,29 @@ var NEWS_FEED = [
     "d": "15 Dec 2026"
   },
   {
-    "t": "Four injured in motorcycle crash near Tomorrowland entrance",
-    "s": "Thaiger",
-    "d": "15 Dec 2026"
-  },
-  {
     "t": "Thailand limits company ride-hailing cars to two years old and 20,000 kilometers",
     "s": "Pattaya Mail",
     "d": "15 Dec 2026"
+  },
+  {
+    "t": "Thailand records 29.49m foreign tourist arrivals by Dec 12",
+    "s": "Nation Thailand",
+    "d": "16 Dec 2026"
+  },
+  {
+    "t": "Paris Hilton Shares the Highlight of Her Family Trip to Thailand—and Why It Melted Her Heart",
+    "s": "Travel + Leisure",
+    "d": "15 Dec 2026"
+  },
+  {
+    "t": "How the Data Center Boom Is Transforming Southeast Asia",
+    "s": "Bloomberg.com",
+    "d": "17 Dec 2026"
+  },
+  {
+    "t": "USS George H.W. Bush’s planned stop in Thailand canceled amid Iran war",
+    "s": "MS NOW",
+    "d": "16 Dec 2026"
   },
   {
     "t": "Thailand holds royal cremation ceremonies for Queen Mother Sirikit, in photos",
@@ -51,37 +71,17 @@ var NEWS_FEED = [
     "t": "Iowa man wanted by authorities for 2 years arrested in Thailand",
     "s": "KCCI",
     "d": "15 Dec 2026"
-  },
-  {
-    "t": "Thailand Raises Household Solar Subsidies by 50% to Boost Uptake",
-    "s": "Bloomberg.com",
-    "d": "16 Dec 2026"
-  },
-  {
-    "t": "Thailand to charge foreign tourists $17 despite falling arrivals",
-    "s": "The Straits Times",
-    "d": "15 Dec 2026"
-  },
-  {
-    "t": "Thailand’s 100-baht travel vouchers go on sale today for expats and residents",
-    "s": "Khaosod English",
-    "d": "15 Dec 2026"
-  },
-  {
-    "t": "Tomorrowland Thailand returns December 10-12, 2027, and Pre-Registration opens this Wednesday",
-    "s": "Tomorrowland",
-    "d": "12 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
-var FX_RATES = {"date":"2026-12-15","USD":33.97,"AUD":21.88,"GBP":43.57,"EUR":36.46};
+var FX_RATES = {"date":"2026-12-16","USD":33.99,"AUD":21.76,"GBP":43.37,"EUR":36.38};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-16","temp":29,"humid":82,"code":2,"hi":33,"rain":93};
+var WX_NOW = {"date":"2026-12-17","temp":33,"humid":53,"code":51,"hi":33,"rain":61};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-01","first":"272375","last2":"83","front3":["276","866"],"back3":["417","792"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3661,"date":"2026-12-16","baht":58800};
+var GOLD = {"usd":3676,"date":"2026-12-17","baht":59100};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":43904,"thb":1492286};
+var BTC = {"usd":44986,"thb":1534407};
