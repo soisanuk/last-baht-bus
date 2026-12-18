@@ -3,48 +3,58 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "Korean man arrested after two weeks with woman's body in Pattaya",
-    "s": "The Korea Herald",
-    "d": "14 Dec 2026"
-  },
-  {
-    "t": "Tomorrowland Pattaya debut generates over 5 billion baht, TAT says",
-    "s": "Thaiger",
-    "d": "16 Dec 2026"
-  },
-  {
-    "t": "Bangkok man arrested for stabbing ex-girlfriend's Australian boyfriend in Pattaya",
+    "t": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream",
     "s": "Khaosod English",
-    "d": "15 Dec 2026"
+    "d": "17 Dec 2026"
   },
   {
-    "t": "Baht bus driver runs after foreign motorist following Pattaya collision",
+    "t": "South Pattaya fire station to stay put, mayor confirms amid safety concerns",
     "s": "Pattaya Mail",
-    "d": "16 Dec 2026"
+    "d": "17 Dec 2026"
   },
   {
-    "t": "Pattaya raid nets two Chinese men, four mystery passports",
+    "t": "British tourist injured in Pattaya Beach clash with foreign couple",
     "s": "Thaiger",
     "d": "17 Dec 2026"
   },
   {
-    "t": "Australian man stabbed after online challenge from Thai girlfriend’s ex",
+    "t": "Thailand braces for coldest winter spell, with cooler weather reaching Pattaya",
     "s": "Pattaya Mail",
-    "d": "16 Dec 2026"
+    "d": "17 Dec 2026"
   },
   {
-    "t": "Moroccan man wanted by Interpol arrested at Sriracha condominium",
-    "s": "Pattaya Mail",
-    "d": "15 Dec 2026"
+    "t": "Two Pattaya transgender women held over $2,000 hotel theft",
+    "s": "Thaiger",
+    "d": "18 Dec 2026"
   },
   {
-    "t": "Thailand limits company ride-hailing cars to two years old and 20,000 kilometers",
+    "t": "Thailand to introduce fully online driving license renewals from December 30",
     "s": "Pattaya Mail",
-    "d": "15 Dec 2026"
+    "d": "17 Dec 2026"
   },
   {
-    "t": "Thailand records 29.49m foreign tourist arrivals by Dec 12",
-    "s": "Nation Thailand",
+    "t": "Russian blacklisted after throwing bottle at woman’s face during Pattaya livestream",
+    "s": "Pattaya Mail",
+    "d": "17 Dec 2026"
+  },
+  {
+    "t": "Thailand opens new registration pathway for commercial fishing vessels operating overseas",
+    "s": "Pattaya Mail",
+    "d": "17 Dec 2026"
+  },
+  {
+    "t": "Thailand says goodbye to Queen Sirikit – in pictures",
+    "s": "The Guardian",
+    "d": "17 Dec 2026"
+  },
+  {
+    "t": "Thailand holds royal cremation ceremonies for Queen Mother Sirikit, in photos",
+    "s": "AP News",
+    "d": "17 Dec 2026"
+  },
+  {
+    "t": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+    "s": "Al Jazeera",
     "d": "16 Dec 2026"
   },
   {
@@ -53,35 +63,25 @@ var NEWS_FEED = [
     "d": "15 Dec 2026"
   },
   {
-    "t": "How the Data Center Boom Is Transforming Southeast Asia",
-    "s": "Bloomberg.com",
-    "d": "17 Dec 2026"
-  },
-  {
     "t": "USS George H.W. Bush’s planned stop in Thailand canceled amid Iran war",
     "s": "MS NOW",
     "d": "16 Dec 2026"
   },
   {
-    "t": "Thailand holds royal cremation ceremonies for Queen Mother Sirikit, in photos",
-    "s": "AP News",
-    "d": "16 Dec 2026"
-  },
-  {
-    "t": "Iowa man wanted by authorities for 2 years arrested in Thailand",
-    "s": "KCCI",
+    "t": "Thailand approves flat $110 entry fee for foreign tourists",
+    "s": "The Standard (HK)",
     "d": "15 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
-var FX_RATES = {"date":"2026-12-16","USD":33.99,"AUD":21.76,"GBP":43.37,"EUR":36.38};
+var FX_RATES = {"date":"2026-12-17","USD":34.04,"AUD":21.92,"GBP":43.48,"EUR":36.46};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-17","temp":33,"humid":53,"code":51,"hi":33,"rain":61};
+var WX_NOW = {"date":"2026-12-18","temp":32,"humid":57,"code":3,"hi":32,"rain":88};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
-var LOTTO = {"date":"2026-12-01","first":"272375","last2":"83","front3":["276","866"],"back3":["417","792"]};
+var LOTTO = {"date":"2026-12-17","first":"605203","last2":"01","front3":["062","766"],"back3":["703","747"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3676,"date":"2026-12-17","baht":59100};
+var GOLD = {"usd":3677,"date":"2026-12-18","baht":59200};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":44986,"thb":1534407};
+var BTC = {"usd":44508,"thb":1519500};
