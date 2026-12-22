@@ -3,85 +3,85 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream",
-    "s": "Khaosod English",
-    "d": "17 Dec 2026"
+    "t": "Tomorrowland Thailand to Add More Thai Design in 2027, Says Organiser Rachata",
+    "s": "Nation Thailand",
+    "d": "21 Dec 2026"
   },
   {
-    "t": "Foreign youth arrested over theft from French tourists in Pattaya",
+    "t": "Australian tourist seeks Pattaya police help after argument with girlfriend",
+    "s": "Pattaya Mail",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "8 injured as Norwegian driver’s BMW hits baht bus in Pattaya",
     "s": "Thaiger",
-    "d": "20 Dec 2026"
+    "d": "21 Dec 2026"
   },
   {
-    "t": "US aircraft carrier cancels Thailand port visit amid extended Middle East deployment",
-    "s": "Pattaya Mail",
-    "d": "18 Dec 2026"
-  },
-  {
-    "t": "Pattaya Walking Street faces urgent fire safety checks ahead of Christmas and New Year",
-    "s": "Pattaya Mail",
-    "d": "19 Dec 2026"
-  },
-  {
-    "t": "Thai industry offices given 90 days to tackle illegal factories and pollution",
-    "s": "Pattaya Mail",
-    "d": "19 Dec 2026"
-  },
-  {
-    "t": "TAT says Pattaya Tomorrowland organiser is owed 40m baht, not 158m",
-    "s": "Thaiger",
-    "d": "19 Dec 2026"
-  },
-  {
-    "t": "Start 2027 with Pattaya Mail January promotion for just 5,000 baht NET",
-    "s": "Pattaya Mail",
-    "d": "19 Dec 2026"
-  },
-  {
-    "t": "Mary Sanvictores delights Pattaya City Expats Club with career stories and entertaining songs",
-    "s": "Pattaya Mail",
-    "d": "19 Dec 2026"
-  },
-  {
-    "t": "USS George H.W. Bush’s planned stop in Thailand canceled amid Iran war",
-    "s": "MS NOW",
-    "d": "16 Dec 2026"
-  },
-  {
-    "t": "Thailand says goodbye to Queen Sirikit – in pictures",
-    "s": "The Guardian",
-    "d": "17 Dec 2026"
-  },
-  {
-    "t": "Thailand’s Pledge of Painless Deficit Cuts Rests on Rosy Outlook",
-    "s": "Bloomberg",
-    "d": "18 Dec 2026"
-  },
-  {
-    "t": "Chinese sea goddess Mazu flies to Thailand with her own boarding pass and VIP treatment",
+    "t": "Canadian influencer Spence the Goat resurfaces in Vietnam after street brawls in Pattaya",
     "s": "Khaosod English",
-    "d": "19 Dec 2026"
+    "d": "21 Dec 2026"
   },
   {
-    "t": "Canada has travel warnings for Mexico, Thailand and more. Here’s what to know about your insurance coverage to avoid thousands in costs - Ya",
-    "s": "Yahoo News Canada",
-    "d": "19 Dec 2026"
+    "t": "Thailand extends Fast Track trademark service to cover full registration process",
+    "s": "Pattaya Mail",
+    "d": "21 Dec 2026"
   },
   {
-    "t": "Nominate now! Thailand Law Firm Awards 2027",
-    "s": "Law.asia",
-    "d": "18 Dec 2026"
+    "t": "2 Indian men held at Pattaya hotel on US call-centre fraud warrant",
+    "s": "Thaiger",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "Turkish fugitive wanted for murder arrested in Pattaya on Interpol Red Notice",
+    "s": "Pattaya Mail",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "OTOP City 2026 draws 26,111 visitors and 83 million baht in opening-day sales",
+    "s": "Pattaya Mail",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+    "s": "Reuters",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass",
+    "s": "VnExpress International",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "News - Boxer Amphibious Ready Group arrives in Thailand",
+    "s": "DVIDS",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "The global journey to Tomorrowland Thailand from Atlanta",
+    "s": "11Alive.com",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "More Than 250 Souls Cast Adrift on Thailand's Islands",
+    "s": "The Maritime Executive",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "US tops Thailand's source of electronic waste",
+    "s": "China Daily",
+    "d": "22 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
-var FX_RATES = {"date":"2026-12-18","USD":34.2,"AUD":22.12,"GBP":43.76,"EUR":36.61};
+var FX_RATES = {"date":"2026-12-21","USD":34.17,"AUD":22.15,"GBP":43.69,"EUR":36.59};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-20","temp":30,"humid":67,"code":51,"hi":31,"rain":57};
+var WX_NOW = {"date":"2026-12-22","temp":30,"humid":53,"code":3,"hi":30,"rain":0};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-17","first":"605203","last2":"01","front3":["062","766"],"back3":["703","747"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3658,"date":"2026-12-20","baht":59150};
+var GOLD = {"usd":3597,"date":"2026-12-22","baht":58150};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":46396,"thb":1586554};
+var BTC = {"usd":44713,"thb":1526330};
