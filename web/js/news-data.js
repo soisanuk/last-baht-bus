@@ -3,85 +3,45 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "Tomorrowland Thailand to Add More Thai Design in 2027, Says Organiser Rachata",
-    "s": "Nation Thailand",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "Australian tourist seeks Pattaya police help after argument with girlfriend",
-    "s": "Pattaya Mail",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "8 injured as Norwegian driver’s BMW hits baht bus in Pattaya",
-    "s": "Thaiger",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "Canadian influencer Spence the Goat resurfaces in Vietnam after street brawls in Pattaya",
-    "s": "Khaosod English",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "Thailand extends Fast Track trademark service to cover full registration process",
-    "s": "Pattaya Mail",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "2 Indian men held at Pattaya hotel on US call-centre fraud warrant",
-    "s": "Thaiger",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "Turkish fugitive wanted for murder arrested in Pattaya on Interpol Red Notice",
-    "s": "Pattaya Mail",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "OTOP City 2026 draws 26,111 visitors and 83 million baht in opening-day sales",
-    "s": "Pattaya Mail",
-    "d": "21 Dec 2026"
-  },
-  {
     "t": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
     "s": "Reuters",
     "d": "21 Dec 2026"
   },
   {
-    "t": "Chinese sea goddess flies to Thailand as VIP passenger with her own boarding pass",
-    "s": "VnExpress International",
-    "d": "21 Dec 2026"
+    "t": "Thailand’s Gen Z Led a Protest Wave. Then the Streets Went Quiet",
+    "s": "Bloomberg.com",
+    "d": "23 Dec 2026"
   },
   {
-    "t": "News - Boxer Amphibious Ready Group arrives in Thailand",
-    "s": "DVIDS",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "The global journey to Tomorrowland Thailand from Atlanta",
-    "s": "11Alive.com",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "More Than 250 Souls Cast Adrift on Thailand's Islands",
-    "s": "The Maritime Executive",
-    "d": "21 Dec 2026"
-  },
-  {
-    "t": "US tops Thailand's source of electronic waste",
-    "s": "China Daily",
+    "t": "Tourist disputes US$1,630 nightlife bill in Thailand – until police check CCTV",
+    "s": "South China Morning Post",
     "d": "22 Dec 2026"
+  },
+  {
+    "t": "Floyd Mayweather vs. Matty Floyd New Fight Date, Schedule for Thailand Revealed After Cancellation",
+    "s": "Bleacher Report",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "Cameras capture tiger cubs in Thailand sanctuary where the predators vanished decades ago",
+    "s": "Yahoo",
+    "d": "21 Dec 2026"
+  },
+  {
+    "t": "Aba Shimon Opens New Kosher Israeli Grill in Koh Samui, Thailand",
+    "s": "YeahThatsKosher",
+    "d": "21 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
-var FX_RATES = {"date":"2026-12-21","USD":34.17,"AUD":22.15,"GBP":43.69,"EUR":36.59};
+var FX_RATES = {"date":"2026-12-22","USD":34.1,"AUD":22.15,"GBP":43.59,"EUR":36.45};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-22","temp":30,"humid":53,"code":3,"hi":30,"rain":0};
+var WX_NOW = {"date":"2026-12-23","temp":31,"humid":51,"code":3,"hi":32,"rain":0};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-17","first":"605203","last2":"01","front3":["062","766"],"back3":["703","747"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3597,"date":"2026-12-22","baht":58150};
+var GOLD = {"usd":3597,"date":"2026-12-23","baht":58000};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":44713,"thb":1526330};
+var BTC = {"usd":47069,"thb":1606975};
