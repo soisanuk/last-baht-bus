@@ -8,58 +8,38 @@ var NEWS_FEED = [
     "d": "25 Dec 2026"
   },
   {
+    "t": "Finnish man shot dead in Pattaya on Christmas Day, Thai brother-in-law arrested",
+    "s": "Pattaya Mail",
+    "d": "25 Dec 2026"
+  },
+  {
     "t": "Finnish man shot dead outside Pattaya on Christmas morning, suspect claims revenge for sister",
     "s": "Khaosod English",
     "d": "25 Dec 2026"
   },
   {
-    "t": "Christmas Day murder of Finnish man by his brother in law following a festive get together over abuse",
-    "s": "Thai Examiner",
-    "d": "25 Dec 2026"
-  },
-  {
-    "t": "No sign of Indian diver, 31, on third day of Pattaya search",
-    "s": "Nation Thailand",
-    "d": "23 Dec 2026"
-  },
-  {
-    "t": "Indian woman goes missing during scuba dive in Thailand, no trace as search enters third day",
-    "s": "Firstpost",
+    "t": "Criminal complaint filed as search for diver enters 4th day",
+    "s": "Divernet",
     "d": "24 Dec 2026"
   },
   {
-    "t": "Saranya Ravichandhiran missing: Indian woman goes missing during scuba dive off Pattaya, husband’s last v",
-    "s": "The Times of India",
+    "t": "US sailors in Pattaya boost mall sales as fleet visits",
+    "s": "Thaiger",
     "d": "24 Dec 2026"
   },
   {
-    "t": "M7 motorway accident causes 4km tailback near Sriracha",
+    "t": "Pattaya nightclub morning raid finds 24 drug-positive visitors and 75 ketamine vapes",
+    "s": "Pattaya Mail",
+    "d": "26 Dec 2026"
+  },
+  {
+    "t": "Foreign tourist climbs 10-metre power pole at busy South Pattaya junction",
     "s": "Pattaya Mail",
     "d": "25 Dec 2026"
   },
   {
-    "t": "Big-bike collision in South Pattaya leaves motorcyclist with broken leg",
+    "t": "Tour guide with no license faces jail after arrest at Pattaya’s Bali Hai Pier",
     "s": "Pattaya Mail",
-    "d": "25 Dec 2026"
-  },
-  {
-    "t": "Foreign influencers ‘need permits to work in Thailand’",
-    "s": "Bangkok Post",
-    "d": "24 Dec 2026"
-  },
-  {
-    "t": "The perfect storm crushing the hopes of Thailand’s youth",
-    "s": "Thai PBS World",
-    "d": "23 Dec 2026"
-  },
-  {
-    "t": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
-    "s": "AP News",
-    "d": "24 Dec 2026"
-  },
-  {
-    "t": "Iranians stranded after Thailand halts flights by US-sanctioned Mahan Air",
-    "s": "Iran International",
     "d": "25 Dec 2026"
   },
   {
@@ -71,17 +51,37 @@ var NEWS_FEED = [
     "t": "Inside Thailand’s ‘Land of Stars,’ where faith lights up Christmas",
     "s": "Vatican News",
     "d": "24 Dec 2026"
+  },
+  {
+    "t": "Iranians stranded after Thailand halts flights by US-sanctioned Mahan Air",
+    "s": "Iran International",
+    "d": "25 Dec 2026"
+  },
+  {
+    "t": "Getting by on chicken bones or becoming a boss: The different lives of Myanmar exiles in Thailand",
+    "s": "The Star",
+    "d": "27 Dec 2026"
+  },
+  {
+    "t": "Thailand reviews $17 tourist fee amid concerns over border tourism",
+    "s": "The Straits Times",
+    "d": "26 Dec 2026"
+  },
+  {
+    "t": "Ancient giants, new ambitions: Inside Thailand’s dinosaur kingdom",
+    "s": "CNA",
+    "d": "25 Dec 2026"
   }
 ];
 // THB per 1 unit — the expat moaning index
 var FX_RATES = {"date":"2026-12-24","USD":33.91,"AUD":22.1,"GBP":43.32,"EUR":36.27};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2026-12-26","temp":30,"humid":53,"code":0,"hi":30,"rain":0};
+var WX_NOW = {"date":"2026-12-27","temp":27,"humid":46,"code":2,"hi":27,"rain":0};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-17","first":"605203","last2":"01","front3":["062","766"],"back3":["703","747"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3637,"date":"2026-12-26","baht":58350};
+var GOLD = {"usd":3637,"date":"2026-12-27","baht":58350};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":48960,"thb":1656870};
+var BTC = {"usd":49231,"thb":1665621};
