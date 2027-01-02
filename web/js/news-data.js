@@ -3,9 +3,14 @@
 // flavor ONLY (bar TVs, newspapers): never gate game logic on headlines.
 var NEWS_FEED = [
   {
-    "t": "Unlicensed Pattaya dive guide left missing Indian tourist alone underwater",
-    "s": "DIVE Magazine",
-    "d": "29 Dec 2026"
+    "t": "Pattaya Countdown 2027 Draws Over 100,000 Visitors, Generates 5bn Baht Boost",
+    "s": "Nation Thailand",
+    "d": "01 Jan 2027"
+  },
+  {
+    "t": "Happy Norwegian tourist gets missing bag back in Pattaya",
+    "s": "Pattaya Mail",
+    "d": "01 Jan 2027"
   },
   {
     "t": "Pattaya countdown live stream: MONO29 from 10.30pm, LYKN at 11pm",
@@ -13,38 +18,38 @@ var NEWS_FEED = [
     "d": "31 Dec 2026"
   },
   {
-    "t": "Pattaya buses and drivers under close watch during New Year holiday rush",
+    "t": "NuNew and LYKN Headline Pattaya Countdown 2027 | ThaiLately",
+    "s": "Howl.link",
+    "d": "02 Jan 2027"
+  },
+  {
+    "t": "Thailand and Bhutan launch free trade deal with sweeping tariff cuts",
+    "s": "Pattaya Mail",
+    "d": "01 Jan 2027"
+  },
+  {
+    "t": "Airfares home to southern Thailand top 5,800 baht during New Year rush",
+    "s": "Pattaya Mail",
+    "d": "01 Jan 2027"
+  },
+  {
+    "t": "Koh Chang expects 30,000 New Year visitors, Trat forecasts 338-million-baht revenue",
     "s": "Pattaya Mail",
     "d": "31 Dec 2026"
   },
   {
-    "t": "Ukrainian tourist found dead in Pattaya police station toilet",
-    "s": "Khaosod English",
+    "t": "New Year island rush leaves 300 tourists stranded in scorching sun at Trat pier",
+    "s": "Pattaya Mail",
+    "d": "31 Dec 2026"
+  },
+  {
+    "t": "US claims to strand vacationing members of Iran’s Revolutionary Guard in Thailand",
+    "s": "The Times of Israel",
     "d": "30 Dec 2026"
   },
   {
-    "t": "Three killed, one critically injured in Rayong pedestrian crash",
-    "s": "Pattaya Mail",
-    "d": "31 Dec 2026"
-  },
-  {
-    "t": "Suvarnabhumi arrivals exceed immigration capacity during New Year travel rush",
-    "s": "Pattaya Mail",
-    "d": "31 Dec 2026"
-  },
-  {
-    "t": "Happy New Year 2027 from Pattaya Mail and thank you for being part of our community",
-    "s": "Pattaya Mail",
-    "d": "31 Dec 2026"
-  },
-  {
-    "t": "Five motorways offer toll-free New Year travel until January 4",
-    "s": "Pattaya Mail",
-    "d": "31 Dec 2026"
-  },
-  {
-    "t": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
-    "s": "Fox News",
+    "t": "Thailand 2026 in review: a shorter welcome and a year of shocks",
+    "s": "Thaiger",
     "d": "31 Dec 2026"
   },
   {
@@ -53,35 +58,30 @@ var NEWS_FEED = [
     "d": "31 Dec 2026"
   },
   {
-    "t": "Woman caught smuggling £400,000 worth of cannabis from Thailand to UK",
-    "s": "BBC",
-    "d": "31 Dec 2026"
-  },
-  {
     "t": "Juvenile Spinosaurid Fossils Found in Thailand",
     "s": "Sci.News",
     "d": "31 Dec 2026"
   },
   {
-    "t": "Thailand to welcome another cold spell after New Year",
-    "s": "Khaosod English",
+    "t": "Woman caught smuggling £400,000 worth of cannabis from Thailand to UK",
+    "s": "BBC",
     "d": "31 Dec 2026"
   },
   {
-    "t": "A pair of pet capybaras escaped at night in Thailand. Rescuers caught one. Then the other walked home by itself",
-    "s": "A-Z Animals",
-    "d": "30 Dec 2026"
+    "t": "Thailand seeks stronger ties with Israel despite tensions over Israeli tourists",
+    "s": "The Jerusalem Post",
+    "d": "01 Jan 2027"
   }
 ];
 // THB per 1 unit — the expat moaning index
 var FX_RATES = {"date":"2026-12-31","USD":34.09,"AUD":22.1,"GBP":43.32,"EUR":36.08};
 // Pattaya right now — the other moaning index
-var WX_NOW = {"date":"2027-01-01","temp":32,"humid":52,"code":0,"hi":32,"rain":0};
+var WX_NOW = {"date":"2027-01-02","temp":32,"humid":49,"code":3,"hi":32,"rain":0};
 // the bar TV's one true channel
 var FOOTY = {"league":"Premier League","games":[{"d":"2026-09-12","done":true,"h":"Bournemouth","hs":2,"a":"Brentford","as":2},{"d":"2026-09-12","done":true,"h":"Aston Villa","hs":1,"a":"Nottm Forest","as":2},{"d":"2026-09-12","done":true,"h":"Chelsea","hs":2,"a":"Hull","as":2},{"d":"2026-09-12","done":true,"h":"C Palace","hs":2,"a":"Ipswich","as":3},{"d":"2026-09-12","done":true,"h":"Liverpool","hs":0,"a":"Fulham","as":0},{"d":"2026-09-12","done":true,"h":"Spurs","hs":0,"a":"Everton","as":0},{"d":"2026-09-12","done":true,"h":"Sunderland","hs":0,"a":"Arsenal","as":2},{"d":"2026-09-13","done":true,"h":"Coventry","hs":0,"a":"Brighton","as":5},{"d":"2026-09-13","done":true,"h":"Man United","hs":0,"a":"Man City","as":1},{"d":"2026-09-14","done":true,"h":"Leeds","hs":4,"a":"Newcastle","as":1},{"d":"2026-09-18","done":false,"h":"Brentford","hs":0,"a":"Chelsea","as":0},{"d":"2026-09-19","done":false,"h":"Spurs","hs":0,"a":"Aston Villa","as":0}]};
 // GLO draw — the girls' retirement plan
 var LOTTO = {"date":"2026-12-17","first":"605203","last2":"01","front3":["062","766"],"back3":["703","747"]};
 // XAU, plus Thai baht-weight gold (96.5%)
-var GOLD = {"usd":3578,"date":"2027-01-01","baht":57700};
+var GOLD = {"usd":3578,"date":"2027-01-02","baht":57700};
 // the coin, for the laser-eyed regular
-var BTC = {"usd":49349,"thb":1682062};
+var BTC = {"usd":46945,"thb":1598413};
